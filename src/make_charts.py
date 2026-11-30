@@ -23,6 +23,8 @@ def main():
     b.paired_hbar(ax, labels, [ba.loc[r, "old"] for r in rows], [ba.loc[r, "new"] for r in rows], {0, 1, 2}, pct, COLOR,
                   names=("Old process", "New rules"))
     b.credit(fig, "made-up Ferncast data; the new rules are simulated on the same leads")
+    _o, _n = ba.loc[rows[1], "old"], ba.loc[rows[1], "new"]
+    b.note_after(ax, pct(_n), f"{float(pct(_n)[:-1]) / float(pct(_o)[:-1]):.1f} times the old rate")
     b.save(fig, IMG / "01_before_after.png")
 
     sb = pd.read_csv(RES / "score_bands.csv")

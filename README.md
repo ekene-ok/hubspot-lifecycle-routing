@@ -11,11 +11,17 @@ This is the follow-up to my [CRM data hygiene audit](https://github.com/ekene-ok
 - **The new rules halve the leads sales handles** (from about 1,270 to 610 a month), give every one an owner, and get 78% a reply within a day
 - **More of those leads buy:** 12% become customers, up from 5%. Across all leads, that's about 19% more customers in six months
 
-![Every lead now gets an owner, and most hear back within a day](images/01_before_after.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/01_before_after_dark.png">
+  <img alt="Every lead now gets an owner, and most hear back within a day" src="images/01_before_after.png">
+</picture>
 
 **How to read it:** grey is the old process and teal is the new rules, tested on the same leads.
 
-![Contacts scoring 40 or more are far more likely to buy](images/02_score_bands.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/02_score_bands_dark.png">
+  <img alt="Contacts scoring 40 or more are far more likely to buy" src="images/02_score_bands.png">
+</picture>
 
 **How to read it:** the teal bars (scores of 40 and up) are the leads that now go to sales.
 
