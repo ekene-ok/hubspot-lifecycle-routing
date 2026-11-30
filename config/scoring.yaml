@@ -1,0 +1,14 @@
+# Lead score = fit points + engagement points. A contact becomes a Marketing Qualified Lead (MQL) at 40 points,
+# or straight away when they request a demo. Points were set from six months of history (see src/score_check.py).
+mql_threshold: 40
+fit:
+  company_size:          {"1-10": 0, "11-50": 10, "51-200": 20, "201-1000": 30, "1000+": 30}
+  job_role:              {"Marketing": 15, "Founder": 15, "Producer": 10, "Sales": 5, "Other": 0, "Student": -30}
+  work_email:            {true: 10, false: -10}
+engagement:
+  pricing_page_views:    {per_view: 5, max: 15}
+  webinar_attended:      {true: 10, false: 0}
+  workspace_active_users: {"0-2": 0, "3-5": 10, "6+": 20}
+  workspace_recordings_30d: {"0-9": 0, "10-24": 5, "25+": 10}
+fast_track:
+  demo_request: true     # skips the threshold: a demo request is always an MQL

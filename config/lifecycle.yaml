@@ -1,0 +1,12 @@
+# Lifecycle stages and what moves a contact into each. HubSpot only moves stages forward on its own.
+stages:
+  - {name: Subscriber, enters_when: "signed up for the newsletter or downloaded content"}
+  - {name: Lead, enters_when: "filled in any form or created a free workspace"}
+  - {name: Marketing Qualified Lead, enters_when: "lead score reaches 60, or requested a demo"}
+  - {name: Sales Qualified Lead, enters_when: "owner logs a qualifying call (budget, need and timing confirmed)"}
+  - {name: Opportunity, enters_when: "a deal is created for the contact's company"}
+  - {name: Customer, enters_when: "a deal is closed won (never set by hand)"}
+recycle:
+  from: Marketing Qualified Lead
+  to: Lead
+  when: "owner marks the contact as not ready, or no reply after the SLA alerts; the contact re-enters at a higher score"

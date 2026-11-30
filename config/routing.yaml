@@ -1,0 +1,24 @@
+# Who gets each MQL. Rules run top to bottom; the first match wins.
+working_hours: {start: 9, end: 17, timezone_by_region: true}
+rules:
+  - name: Existing account owner
+    when: company_has_owner
+    assign: company_owner
+  - name: Large companies by region
+    when: company_size in ["201-1000", "1000+"]
+    assign: round_robin
+    team_by_region: {North America: [Ava, Marcus], Europe: [Ines], Rest of world: [Marcus]}
+  - name: Everyone else
+    when: always
+    assign: round_robin
+    team: [Priya, Jonah, Leah, Sam]
+capacity:
+  max_open_mqls_per_rep: 40     # skip a rep who already has 40 open MQLs
+sla:
+  first_touch_hours: 24         # task + manager alert if no call, email or meeting by then
+  second_alert_hours: 48
+product_qualified_accounts:
+  flag_when: {active_users_30d_at_least: 6, recordings_30d_at_least: 25, plan_in: [Free, Creator, Pro]}
+  assign: round_robin
+  team: [Priya, Jonah, Leah, Sam]
+  task: "Product-qualified account: review usage and reach out within 2 business days"

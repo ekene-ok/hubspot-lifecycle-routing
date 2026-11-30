@@ -1,0 +1,6 @@
+speed,mqls,customer_rate
+1 Within 1 hour,105,0.0762
+2 Within 1 day,2188,0.0722
+3 Within 3 days,1154,0.0485
+4 Later,163,0.0552
+5 Never,4032,0.0456

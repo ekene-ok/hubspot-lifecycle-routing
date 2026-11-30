@@ -1,0 +1,14 @@
+[
+  {"name": "fit_score", "label": "Fit score", "type": "number", "fieldType": "number", "groupName": "contactinformation",
+   "description": "Points for company size, job role and work email (config/scoring.yaml)"},
+  {"name": "engagement_score", "label": "Engagement score", "type": "number", "fieldType": "number", "groupName": "contactinformation",
+   "description": "Points for pricing page views, webinars and workspace usage"},
+  {"name": "routing_rule", "label": "Routing rule", "type": "string", "fieldType": "text", "groupName": "contactinformation",
+   "description": "Which routing rule assigned the owner"},
+  {"name": "mql_sla_due", "label": "MQL first-touch due", "type": "datetime", "fieldType": "date", "groupName": "contactinformation",
+   "description": "When the first call, email or meeting is due (24 hours after becoming an MQL)"},
+  {"name": "product_qualified", "label": "Product qualified", "type": "enumeration", "fieldType": "booleancheckbox",
+   "groupName": "companyinformation", "objectType": "companies",
+   "options": [{"label": "Yes", "value": "true"}, {"label": "No", "value": "false"}],
+   "description": "Workspace has 6+ active users and 25+ recordings in 30 days on a self-serve plan"}
+]
