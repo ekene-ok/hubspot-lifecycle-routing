@@ -1,15 +1,15 @@
 # HubSpot Lifecycle and Lead Routing: How Do We Make Sure No Lead Goes Unanswered?
 
-**In one line:** new rules give every qualified lead an owner and get 78% a reply within a day (up from 30%), which could mean about 19% more customers.
+**In one line:** with new rules, every qualified lead gets an owner and 78% hear back within a day (up from 30%). That could mean about 19% more customers.
 
-This is the follow-up to my [CRM data hygiene audit](https://github.com/ekene-ok/crm-data-hygiene-audit) for Ferncast, a fictional video and podcast recording app. The audit found many leads that nobody in sales owned. Here I design the fix: rules for which leads go to sales, who gets each one, and what happens if nobody follows up. I tested them on six months of made-up leads.
+This picks up where my [CRM data hygiene audit](https://github.com/ekene-ok/crm-data-hygiene-audit) left off. Ferncast is a made-up video and podcast recording app, and the audit found a lot of leads that nobody in sales owned. Here I work on the fix: which leads go to sales, who gets each one, and what happens if nobody follows up. I tested the rules on six months of made-up leads.
 
 ## What I found
 
-- **The old process sent sales too much, too slowly.** Almost every form fill counted as a sales-ready lead. 39% were never assigned, and only 30% heard back within a day
-- **A simple points score separates buyers from browsers.** Contacts scoring 40 or more became customers at 8% to 17%, against 1% to 3% below that
-- **The new rules halve the leads sales handles** (from about 1,270 to 610 a month), give every one an owner, and get 78% a reply within a day
-- **More of those leads buy:** 12% become customers, up from 5%. Across all leads, that's about 19% more customers in six months
+- **Sales was getting too many leads, too slowly.** Almost every form fill counted as ready for sales. 39% were never given to anyone, and only 30% heard back within a day
+- **A simple points score tells you who's buying and who's browsing.** 8% to 17% of contacts with 40 points or more became customers, compared to 1% to 3% below that
+- **The new rules cut the leads sales handles in half** (from about 1,270 to 610 a month). Every one of them has an owner, and 78% hear back within a day
+- **More of those leads buy.** 12% become customers, up from 5%. Across all leads, that's about 19% more customers in six months
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/01_before_after_dark.png">
@@ -27,13 +27,13 @@ This is the follow-up to my [CRM data hygiene audit](https://github.com/ekene-ok
 
 ## What I'd do
 
-1. Turn on the score and the routing rules, with the 24-hour follow-up alert
-2. Send leads below 40 to helpful emails instead of sales, so they can come back when they're ready
-3. After 60 days, check which leads bought and adjust the points
+1. Turn on the score and the routing rules, with an alert if nobody has followed up in 24 hours
+2. Send helpful emails to anyone under 40 points instead of passing them to sales, so they can come back when they're ready
+3. Check which leads bought after 60 days, and adjust the points from there
 
 ## Why it matters
 
-About 177 more customers a year, worth roughly $0.6M to $1.3M in first-year revenue (assuming $3,600 to $7,200 per customer). Each sales rep also goes from about 42 new leads a week to 20.
+That's about 177 more customers a year, worth roughly $0.6M to $1.3M in first-year revenue (assuming each one pays $3,600 to $7,200). Each salesperson also goes from about 42 new leads a week to 20.
 
 ## Words used here
 
